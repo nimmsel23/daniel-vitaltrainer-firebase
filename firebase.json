@@ -39,14 +39,26 @@
         }
       ],
       "site": "daniel-vitaltrainer",
-      "rewrites": [
+      "redirects": [
         {
           "source": "/the-fire",
-          "destination": "/angebote/the-fire/index.html"
+          "destination": "https://landingpage-vitaltrainer.webflow.io",
+          "type": 302
         },
         {
           "source": "/the-fire/**",
-          "destination": "/angebote/the-fire/index.html"
+          "destination": "https://landingpage-vitaltrainer.webflow.io",
+          "type": 302
+        },
+        {
+          "source": "/angebote/the-fire",
+          "destination": "https://landingpage-vitaltrainer.webflow.io",
+          "type": 302
+        },
+        {
+          "source": "/angebote/the-fire/**",
+          "destination": "https://landingpage-vitaltrainer.webflow.io",
+          "type": 302
         }
       ]
     },
