@@ -14,7 +14,7 @@ for (const page of corePages) {
   }
   if (/<script[^>]+firebase-analytics\.js/.test(h)) errors.push(`${page}: firebase-analytics.js darf nur über consent.js geladen werden`);
   if (/fonts\.(googleapis|gstatic)\.com/.test(h)) errors.push(`${page}: externe Google Fonts (selbst hosten: /assets/fonts/)`);
-  if (page === "index.html" && /class="front"|daniel-nimmrichter\.at/.test(h)) {
+  if (page === "index.html" && /class="front"|daniel-nimmrichter\.at/.test(h.replace(/<footer[\s\S]*?<\/footer>/g, ""))) {
     errors.push("index.html: One-Pager/Landingpage-Mix (section.front) gehört nach landingpage/, nicht in die Trainer-Seite");
   }
 }

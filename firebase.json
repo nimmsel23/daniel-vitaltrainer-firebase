@@ -38,7 +38,17 @@
           ]
         }
       ],
-      "site": "daniel-vitaltrainer"
+      "site": "daniel-vitaltrainer",
+      "rewrites": [
+        {
+          "source": "/the-fire",
+          "destination": "/angebote/the-fire/index.html"
+        },
+        {
+          "source": "/the-fire/**",
+          "destination": "/angebote/the-fire/index.html"
+        }
+      ]
     },
     {
       "public": "dist-landingpage",
