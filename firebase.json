@@ -49,6 +49,16 @@
           "source": "/webflow/angebote/the-fire/**",
           "destination": "https://landingpage-vitaltrainer.webflow.io",
           "type": 302
+        },
+        {
+          "source": "/fire",
+          "destination": "/the-fire",
+          "type": 301
+        },
+        {
+          "source": "/fire/**",
+          "destination": "/the-fire",
+          "type": 301
         }
       ],
       "rewrites": [
