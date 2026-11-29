@@ -77,6 +77,14 @@
         {
           "source": "/angebote/the-fire/**",
           "destination": "/produkte/the-fire/index.html"
+        },
+        {
+          "source": "/angebot/the-fire",
+          "destination": "/produkte/the-fire/index.html"
+        },
+        {
+          "source": "/angebot/the-fire/**",
+          "destination": "/produkte/the-fire/index.html"
         }
       ]
     },
