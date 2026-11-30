@@ -126,7 +126,19 @@
           ]
         }
       ],
-      "site": "daniel-nimmrichter"
+      "site": "daniel-nimmrichter",
+      "redirects": [
+        {
+          "source": "/angebot/the-fire",
+          "destination": "https://vitalos.at/the-fire",
+          "type": 302
+        },
+        {
+          "source": "/angebot/the-fire/**",
+          "destination": "https://vitalos.at/the-fire",
+          "type": 302
+        }
+      ]
     }
   ]
 }
