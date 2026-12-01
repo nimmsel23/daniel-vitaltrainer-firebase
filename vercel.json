@@ -1,0 +1,85 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist-firebase",
+  "installCommand": "npm install",
+  "framework": null,
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)\\.(png|jpg|jpeg|webp|svg|woff2)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public,max-age=31536000,immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/webflow/angebote/the-fire",
+      "destination": "https://landingpage-vitaltrainer.webflow.io",
+      "permanent": false
+    },
+    {
+      "source": "/webflow/angebote/the-fire/:path*",
+      "destination": "https://landingpage-vitaltrainer.webflow.io",
+      "permanent": false
+    },
+    {
+      "source": "/fire",
+      "destination": "/the-fire",
+      "permanent": true
+    },
+    {
+      "source": "/fire/:path*",
+      "destination": "/the-fire",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/the-fire",
+      "destination": "/produkte/the-fire"
+    },
+    {
+      "source": "/the-fire/:path*",
+      "destination": "/produkte/the-fire"
+    },
+    {
+      "source": "/angebote/the-fire",
+      "destination": "/produkte/the-fire"
+    },
+    {
+      "source": "/angebote/the-fire/:path*",
+      "destination": "/produkte/the-fire"
+    },
+    {
+      "source": "/angebot/the-fire",
+      "destination": "/produkte/the-fire"
+    },
+    {
+      "source": "/angebot/the-fire/:path*",
+      "destination": "/produkte/the-fire"
+    }
+  ]
+}

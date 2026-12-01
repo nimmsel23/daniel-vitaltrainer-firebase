@@ -1,0 +1,5 @@
+# Cloudflare Pages — Landingpage (daniel-nimmrichter / dist-landingpage)
+# Firebase Hosting für diese Site bleibt parallel bestehen.
+name = "daniel-nimmrichter"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "dist-landingpage"

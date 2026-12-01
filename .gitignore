@@ -9,3 +9,6 @@ firebase-debug.*.log
 .DS_Store
 daniel-vitaltrainer-*.json
 dist-landingpage/
+.vercel/
+/RESULTS.md
+.wrangler/

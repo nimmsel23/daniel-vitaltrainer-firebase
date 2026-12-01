@@ -1,6 +1,14 @@
 # Hinweise für Agents (ChatGPT, Claude web, Codex …)
 
-Dieses Repo ist die **Deploy-Quelle** der Vitaltrainer-Website auf Firebase (`daniel-vitaltrainer.web.app` / `vitalos.at`). ChatGPT committed Pakete ins Vault `Vitaltrainer/website/`; der Sync/Build importiert sie.
+Dieses Repo ist die **Deploy-Quelle** der Vitaltrainer-Website. **Live-SOT bleibt Firebase** (`daniel-vitaltrainer.web.app` / `vitalos.at`); Firebase Hosting + `deploy.yml` / `preview.yml` bleiben unverändert.
+
+**Vercel parallel (Team `vitalos1`, Projekt `daniel-vitaltrainer`):** `vercel.json` spiegelt Redirects/Rewrites/Headers der Firebase-Hauptseite; Output `dist-firebase`. Alias: `https://daniel-vitaltrainer.vercel.app` (Deployment Protection an). Lokal/CLI: `npm run deploy:vercel`. Domains/DNS bleiben bei Firebase, bis explizit umgestellt wird.
+
+**Cloudflare Pages parallel (Landing `daniel-nimmrichter`):** Output `dist-landingpage` (gleiche Quelle wie Firebase-Site `daniel-nimmrichter`). `wrangler.toml` + `_redirects`/`_headers` aus dem Build. CLI: `npm run deploy:cloudflare`. Firebase Hosting für die Landing bleibt parallel.
+
+**Domain `daniel-nimmrichter.at` → Cloudflare (2026-12-01):** Zone + Pages-Custom-Domains (Apex + `www`) + CNAME → `daniel-nimmrichter.pages.dev` sind angelegt. Alter Firebase-Versuch hing an SSL-SAN-Mismatch (`CN=firebaseapp.com` trotz A→Firebase-IP). **Offen:** Nameserver beim Registrar (hostdomains) von `ns1–4.hostdomains.net` auf Cloudflare umstellen: `june.ns.cloudflare.com` + `rene.ns.cloudflare.com`. Danach Zone aktiv, Zertifikat/Verification selbst.
+
+ChatGPT committed Pakete ins Vault `Vitaltrainer/website/`; der Sync/Build importiert sie.
 
 ## Pakete (Vault → hier)
 
